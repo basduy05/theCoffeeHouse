@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- Định nghĩa kiểu font thường -->
+    <font
+        app:font="@font/nunito_sans_regular"
+        app:fontStyle="normal"
+        app:fontWeight="600" />
+        
+    <!-- Định nghĩa kiểu font đậm -->
+    <font
+        app:font="@font/nunito_sans_bold"
+        app:fontStyle="normal"
+        app:fontWeight="600" />
+</font-family>

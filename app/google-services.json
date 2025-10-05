@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403831822192",
+    "project_id": "thecoffeehouse-c9472",
+    "storage_bucket": "thecoffeehouse-c9472.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403831822192:android:f089d6b2224aee627d61b5",
+        "android_client_info": {
+          "package_name": "com.example.thecoffeehouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGKmkLOqz0LC8M3xpZ02ri_Ip_4mYaqgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

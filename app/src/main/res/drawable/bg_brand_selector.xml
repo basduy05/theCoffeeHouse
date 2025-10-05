@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Trạng thái KHI ĐƯỢC CHỌN (state_selected="true") -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/tch_orange_light" /> <!-- Nền màu cam nhạt -->
+            <corners android:radius="12dp" />
+            <stroke android:width="1.5dp" android:color="@color/tch_orange" /> <!-- Viền màu cam đậm -->
+        </shape>
+    </item>
+
+    <!-- Trạng thái MẶC ĐỊNH (không được chọn) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/tch_card_white" /> <!-- Nền màu trắng -->
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="@color/tch_border_light" /> <!-- Viền màu xám nhạt -->
+        </shape>
+    </item>
+
+</selector>

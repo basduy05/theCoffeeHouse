@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:layout_marginHorizontal="32dp"> <!-- Tạo khoảng cách hai bên -->
+
+    <!-- Ảnh quảng cáo chính -->
+    <ImageView
+        android:id="@+id/iv_promo_image"
+        android:layout_width="339dp"
+        android:layout_height="441dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/popup_promo_matcha"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="3:4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <!-- Tỷ lệ ảnh, có thể cần điều chỉnh -->
+
+
+    <!-- Nút đóng (ImageView) -->
+    <ImageView
+        android:id="@+id/btn_close_dialog"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/bg_circle_dark"
+        android:padding="6dp"
+        android:src="@drawable/ic_close_circle"
+        app:layout_constraintEnd_toEndOf="@id/iv_promo_image"
+        app:layout_constraintTop_toTopOf="@id/iv_promo_image"
+        app:tint="@color/white" />
+    <!-- Sẽ tạo ở bước sau -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

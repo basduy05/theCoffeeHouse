@@ -1,0 +1,6 @@
+<!-- app/src/main/res/drawable/bg_button_disable.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#CCCCCC" /> <!-- Màu xám nhạt -->
+    <corners android:radius="8dp" />
+</shape>

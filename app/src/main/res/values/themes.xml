@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- Theme này kế thừa từ Theme.MaterialComponents.DayNight.NoActionBar -->
+    <!-- nghĩa là nó sẽ không có thanh Action Bar mặc định của Android -->
+    <style name="Theme.TheCoffeeHouse" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <!-- Màu cam chủ đạo, được dùng cho các nút, icon, thanh tiến trình -->
+        <item name="colorPrimary">@color/tch_orange</item>
+        <item name="colorPrimaryVariant">@color/tch_orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. -->
+        <!-- Thường dùng cho các yếu tố thứ cấp. Ở đây cũng dùng màu cam cho đồng bộ. -->
+        <item name="colorSecondary">@color/tch_orange</item>
+        <item name="colorSecondaryVariant">@color/tch_orange</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Màu cho Status Bar -->
+        <!-- Dòng này sẽ làm Status Bar có màu giống vớicolorPrimary -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Tùy chỉnh cho giao diện Android mới hơn (API 30+) -->
+        <!-- Điều này giúp System UI (thanh điều hướng, thanh trạng thái) -->
+        <!-- không che khuất nội dung ứng dụng -->
+        <item name="android:windowLightStatusBar">true</item> <!-- Thường dùng khi nền Status Bar sáng -->
+
+        <!-- === TÙY CHỈNH FONT CHỮ CHO TOÀN ỨNG DỤNG === -->
+        <!-- Áp dụng font 'nunito_sans' cho tất cả các Text View, Button, etc. -->
+        <!-- Đảm bảo bạn đã đặt đúng tên file font là 'nunito_sans.xml' trong thư mục res/font -->
+        <item name="android:fontFamily">@font/nunito_sans</item>
+
+
+        <!-- Các item tùy chỉnh khác nếu cần -->
+        <!-- Ví dụ: Bạn có thể tùy chỉnh màu cho các phần khác của Material Components -->
+        <!-- <item name="colorSurface">@color/tch_card_white</item> -->
+        <!-- <item name="colorOnSurface">@color/tch_text_dark</item> -->
+
+    </style>
+
+    <!-- Có thể có theme cho chế độ tối (night mode) nếu bạn muốn -->
+    <!-- Nếu không cần, bạn có thể xóa file themes.xml (night) -->
+    <style name="Theme.TheCoffeeHouse.DayNight" parent="Theme.TheCoffeeHouse" />
+
+    <!-- Style for service items like "Đổi Bean", "Đơn hàng"... -->
+    <style name="ServiceItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="ServiceItemIcon">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+    </style>
+
+    <style name="ServiceItemText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textColor">@color/tch_text_dark</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="PromotionDialogTheme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item> <!-- Làm mờ nền phía sau -->
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+</resources>
